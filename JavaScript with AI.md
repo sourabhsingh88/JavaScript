@@ -1,6 +1,6 @@
 # JavaScript Notes + AI Tasks
 
-33 topics with short explanations, examples and an AI task for each.
+33 topics with short explanations, examples and an AI task for each =>
 
 **How to do an AI task:** try it yourself first, verify what AI says by running code, and never paste passwords or keys into an AI tool.
 
